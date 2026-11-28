@@ -1,21 +1,20 @@
 # 🌍 Beyond Economic Growth
-### Climate Resilience, Agriculture, and Trade as Drivers of Food Security
+### Exploring the relationship between Economic Growth and Food Availability
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.40-FF4B4B?logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-5.24-3F4F75?logo=plotly&logoColor=white)
 
-**Data Visualization — M.Sc. Data Science Final Project**
+An interactive data visualisation project exploring how economic prosperity, climate conditions, agricultural capacity and trade relate to food availability across countries.
 
-**[🔗 Live Dashboard](https://beyond-economic-growth.streamlit.app/)** &nbsp;|&nbsp; **[📊 Presentation](presentation/Beyond_Economic_Growth.pdf)** &nbsp;|&nbsp; **[📓 Notebooks](notebooks/)**
+**[🔗 Live Dashboard](https://beyond-economic-growth.streamlit.app/)** | [📓 Exploratory Notebooks](notebooks/) | [📊 Project Presentation](presentation/Beyond_Economic_Growth.pdf)
 
 ---
 
 ## At a Glance
 
-| | | |
-|:---:|:---:|:---:|
 | **177** | **2010–2023** | **7** |
+|:---:|:---:|:---:|
 | Countries | Years Covered | Dashboard Pages |
 
 ---
@@ -108,50 +107,62 @@ beyond-economic-growth/
 
 ## Analytical Framework
 
-The project investigates **twelve analytical questions** organised into four themes:
+The project addresses **twelve analytical questions**, organised into four themes:
 
-- **Economy & Prosperity** — AQ1, AQ6, AQ9
-- **Climate & Resilience** — AQ2, AQ3, AQ4
-- **Agriculture & Trade** — AQ5, AQ7, AQ8
-- **Change & Composite Analysis** — AQ10, AQ11, AQ12
+| Theme | Analytical Questions |
+|---|---|
+| Economy & Prosperity | AQ1, AQ6, AQ9 |
+| Climate & Resilience | AQ2, AQ3, AQ4 |
+| Agriculture & Trade | AQ5, AQ7, AQ8 |
+| Change & Composite Analysis | AQ10, AQ11, AQ12 |
 
 ---
 
 ## Interactive Dashboard
 
-The Streamlit application provides:
+The Streamlit dashboard consists of seven pages:
 
-- Executive Overview
-- Global Trends
-- Economy & Food
-- Climate Impact
-- Agriculture & Production
-- Country Explorer
-- Rankings
+| Dashboard Page | Description |
+|---|---|
+| Executive Overview | Global KPIs and overview |
+| Global Trends | Exploration of global trends |
+| Economy & Food | Economic indicators and food availability |
+| Climate Impact | Climate-related analysis |
+| Agriculture & Production | Agricultural land and production patterns |
+| Country Explorer | Country-level exploration and regional comparisons |
+| Rankings | Country rankings based on selected indicators |
 
-### Dashboard Features
+### Key Features
 
-- Interactive sidebar filters (Year, Region)
-- Country-level exploration with regional benchmarking
-- KPI cards with vs.-regional-average deltas
-- Plotly visualisations throughout
-- CVD-safe, accessible colour palette
-- Responsive layout
-
----
-
-## Technologies
-
-- Python
-- Streamlit
-- Plotly
-- Pandas
-- NumPy
-- SciPy
+- Interactive filters for year and region.
+- Country-level exploration with regional benchmarking.
+- KPI cards with regional average comparisons.
+- Interactive Plotly visualisations.
+- Colour-vision-deficiency-conscious colour palette.
+- Responsive dashboard layout.
 
 ---
 
-## Installation
+## Technologies Used
+
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Dashboard Framework | Streamlit |
+| Data Visualisation | Plotly |
+| Data Manipulation | Pandas, NumPy |
+| Statistical Analysis | SciPy |
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3.11
+- pip
+
+### Installation
 
 Clone the repository:
 ```bash
@@ -170,29 +181,18 @@ streamlit run Home.py
 
 ---
 
-## Project Deliverables
-
-- Data Preparation Notebook
-- Analytical Questions Notebook
-- Interactive Streamlit Dashboard
-- Final Project Presentation (PDF)
-
----
-
 ## Future Improvements
 
 Potential extensions include:
 
-- Additional climate indicators
-- Forecasting models
-- Scenario analysis
-- Policy simulation
-- Automated data updates
+- Incorporating additional climate and environmental indicators.
+- Exploring time-series forecasting for selected indicators.
+- Extending the composite resilience assessment.
+- Automating data updates.
 
 ---
 
 ## Author
 
 **Anupriya Segar**
-M.Sc. Data Science — University of Europe for Applied Sciences
-Developed for the Data Visualization course, Summer Semester 2026
+
